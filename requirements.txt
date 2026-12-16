@@ -1,0 +1,9 @@
+easyocr
+pymupdf
+pydantic>=2.7
+fastapi
+uvicorn
+gradio>=4.0
+anthropic
+google-genai
+python-multipart
